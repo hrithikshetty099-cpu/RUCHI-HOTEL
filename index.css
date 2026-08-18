@@ -1,0 +1,82 @@
+#header {
+        background-color: #727473;
+        padding: 10px 0;
+        text-align: center;
+        display: flex;
+        justify-content: space-between;
+
+    }
+    #logo-content {
+        display: flex;
+        
+    }
+
+    #firsth1{
+        padding: 0px 10px 20px;
+        margin-left: 10px;
+    }
+    #search input {
+        padding: 5px;
+        border-radius: 20px;
+        margin-left: 20px;
+    }
+    #button {
+        background-color: #42c0c0;
+        color: rgb(245, 249, 248);
+        border-radius: 20px;
+        padding:20px;
+        border: none;
+        
+    }
+    #button1{
+        background-color: #42c0c0;
+        color: rgb(245, 249, 248);
+        border-radius: 20px;
+        padding:20px;
+        border: none;
+    }
+    a{
+        text-decoration: none;
+         color: rgb(72, 194, 164);
+         padding: 20px;
+    }
+
+
+    
+    #order-card {
+        display: flex;
+        flex-direction: column;
+        
+    }
+    #order-card-container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        padding: 20px;
+    }
+
+    
+    #product {
+        display: flex;
+        flex-direction: column;
+    }
+    #product-card-container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        padding: 20px;
+    }
+    #box{
+        width: 200px;
+        height: 200px;
+        border: 1px solid #070606;
+        border-radius: 5px;
+        margin: 10px;
+        padding: 10px;
+        background-color: #d58686;
+        align-items: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        
+    }
